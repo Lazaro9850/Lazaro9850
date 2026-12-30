@@ -1,6 +1,6 @@
 # Oi! Eu sou o Lázaro Gabriel 👋
 
-**Desenvolvedor Python e Java** · Estudante de Desenvolvimento de Sistemas · Em busca de uma vaga como júnior
+**Desenvolvedor Python e Django** · Estagiário na MUPI Systems · Estudante de Sistemas de Informação na Unimontes
 
 Gosto de explorar linguagens diferentes para entender como cada uma resolve o mesmo problema. Meu foco é programação e
 construção de lógica, criando soluções eficientes e fáceis de usar.
@@ -24,7 +24,7 @@ USB, até em aparelhos de 2012.
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [Salários na Área de Dados](https://github.com/Lazaro9850/imersao_dados_python) | Dashboard interativo com 133 mil registros de salários | Python, Streamlit, pandas, Plotly |
-| [System Msg](https://github.com/Lazaro9850/System_Msg) | Chat em tempo real entre abas do navegador ([testar](https://lazaro9850.github.io/System_Msg/)) | HTML, CSS, JavaScript |
+| [System Msg](https://github.com/Lazaro9850/System_Msg) | Chat em tempo real entre abas do navegador ([testar](https://lazaro9850.github.io/System_Msg/)) | React, TypeScript, Tailwind CSS |
 | [Beecrowd](https://github.com/Lazaro9850/Beecrowd) | 64 problemas de lógica resolvidos, com testes automáticos | Python, Java |
 
 ## Tecnologias
